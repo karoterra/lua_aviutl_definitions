@@ -1139,6 +1139,8 @@ function obj.getvalue(layer,effect,item,time,section)end
 ---|'"offset.xyz"' # アンカーポイントの表示オフセットを3D座標で設定する ※後続引数：X, Y, Z
 ---|'"screen"' # スクリーン座標で制御する ※デフォルトはオブジェクト座標
 ---|'"small"' # 小さいアンカーポイントで表示する
+---|'"snap"' # アンカーポイントの移動時にスナップさせる ※"target"が設定されたアンカー座標にスナップする
+---|'"target"' # アンカーポイントをスナップの対象先の座標に設定する
 ---|integer
 ---|table
 
